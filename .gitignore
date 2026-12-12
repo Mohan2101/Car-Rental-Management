@@ -1,0 +1,35 @@
+# Visual Studio & .NET build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.tmp
+*.log
+
+# Visual Studio upgrade backups & logs
+[Bb]ackup*/
+_UpgradeReport_Files/
+UpgradeLog*.htm
+UpgradeLog*.XML
+
+# Microsoft Access lock files
+*.ldb
+*.laccdb
+
+# Downloaded archive boilerplate
+READ ME FIRST !!!!.txt
+terms-and-condition.pdf
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
